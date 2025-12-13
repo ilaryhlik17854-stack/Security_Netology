@@ -100,7 +100,7 @@ ip kalilinux: 192.168.56.101
 
 ![13-01-06](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/13-01-06.png?raw=true)
 
-файл сканирования [TCP_SYN.pcapng]()
+файл сканирования [TCP_SYN.pcapng](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/TCP_SYN.pcapng)
 
 2) FIN: nmap -sF 192.168.56.102
 
@@ -113,7 +113,7 @@ ip kalilinux: 192.168.56.101
 
 ![13-01-07](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/13-01-07.png?raw=true)
 
-файл сканирования [TCP_FIN.pcapng]()
+файл сканирования [TCP_FIN.pcapng](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/TCP_FIN.pcapng)
 
 3) Xmas: nmap -sX 192.168.56.102
 
@@ -125,7 +125,7 @@ ip kalilinux: 192.168.56.101
 
 ![13-01-08](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/13-01-08.png?raw=true)
 
-файл сканирования [TCP_Xmas.pcapng]()
+файл сканирования [TCP_Xmas.pcapng](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/TCP_Xmas.pcapng)
 
 4) nmap -sU 192.168.56.102
 
@@ -139,7 +139,7 @@ ip kalilinux: 192.168.56.101
 
 ![13-01-09](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/13-01-09.png?raw=true)
 
-файл сканирования [UDP.pcapng]()
+файл сканирования [UDP.pcapng](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/1%20-%20%20Vulnerabilities%20and%20attacks/img/UDP.pcapng)
 
 
 
