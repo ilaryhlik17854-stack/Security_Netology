@@ -37,19 +37,24 @@ ecryptfs-migrate-home -u cryptouser
 
 Подключаем к VirtualBox дополнительеный диск 100 МБ
 ![13-02-04](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-04.png?raw=true)
+
 Перед шифрованием диска, найти подключенный диск. Запустим в терминале следующую утилиту:
 ```
 fdisk –l
 ```
 ![13-02-05](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-05.png?raw=true)
+
 Для создания раздела воспользуемся утилитой ```parted```
+
 ```
 sudo parted /dev/sdb
 mklabel gpt
 mkpart primary ext4 1MB 100MB
 print
 ```
+
 ![13-02-06](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-06.png?raw=true)
+
 Создадим ключ шифрования, используя команду DD:
 ```
 sudo dd if=/dev/urandom of=/root/secret.key bs=1024 count=2
@@ -68,10 +73,12 @@ sudo apt-get install cryptsetup
 cryptsetup luksFormat /dev/sdb1 /root/secret.key
 ```
 ![13-02-07](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-07.png?raw=true)
+
 Теперь свяжем сгенерированный ключ с томом /dev/sdb1. Это позволит в дальнейшем пропускать процедуру авторизации при каждом обращении к разделу, а также скроет подсказки к паролю от других пользователей:
 ```
 cryptsetup luksAddKey /dev/sdb1 /root/secret.key --key-file=/root/secret.key
 ```
+
 После выполнения операции перейдем к конфигурированию. Сначала создадим промежуточный вариант подключения к шифрованному объекту. Для этого воспользуемся функцией LuksOpen:
 ```
 cryptsetup luksOpen /dev/sdb1 secret --key-file=/root/secret.key
@@ -83,6 +90,7 @@ cryptsetup -v status secret
 ```
 ![13-02-08](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-08.png?raw=true)
 ![13-02-09](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-09.png?raw=true)
+
 ### Монтирование тома
 ```
 sudo mkdir -p /secret
