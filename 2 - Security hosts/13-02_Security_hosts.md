@@ -11,10 +11,16 @@
 
 *В качестве ответа  пришлите снимки экрана домашнего каталога пользователя с исходными и зашифрованными данными.*  
 
+```
 sudo apt-get install ecryptfs-utils
+``
+
 ![13-02-01](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-01.png?raw=true)
+
 Скрит создаст зашифрованный домашний каталог для пользователя 
+```
 ecryptfs-migrate-home -u cryptouser
+```
 ![13-02-02](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-02.png?raw=true)
 
 ![13-02-03](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-03.png?raw=true)
