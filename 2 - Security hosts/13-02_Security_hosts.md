@@ -13,7 +13,7 @@
 
 ```
 sudo apt-get install ecryptfs-utils
-``
+```
 
 ![13-02-01](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/2%20-%20Security%20hosts/img/13-02-01.png?raw=true)
 
