@@ -6,9 +6,9 @@
 1. Подготовка защищаемой системы:
 
 - установите **Suricata**,
-![13-03-01]()
+![13-03-01](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-01.png?raw=true)
 - установите **Fail2Ban**.
-![13-03-02]()
+![13-03-02](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-02.png?raw=true)
 2. Подготовка системы злоумышленника: установите **nmap** и **thc-hydra** либо скачайте и установите **Kali linux**.
 
 Обе системы должны находится в одной подсети.
@@ -35,10 +35,10 @@
 ## Решение 1
 
 Скрин сканировния nmap c машины kalilinux
-![13-03-03]()
+![13-03-03](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-03.png?raw=true)
 
 Логи на атакуемой машине 
-![13-03-04]()
+![13-03-04](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-04.png?raw=true)
 ```
 sudo nmap -sA 192.168.100.143
 Логи отсутствуют
@@ -94,7 +94,7 @@ sudo nmap -sV 192.168.100.143
 
 ## до влючения fail2ban
 
-![13-03-05]()
+![13-03-05](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-05.png?raw=true)
 
 ```
 логи suricata
@@ -154,6 +154,6 @@ Jan 12 21:23:08 ubuntuserver2204 sshd[1800]: pam_unix(sshd:auth): authentication
 ## сканирование при включенном fail2ban
 видет в файле /var/log/auth.log переборку и блокирует соединение с хостом
 
-![13-03-06]()
+![13-03-06](https://github.com/ilaryhlik17854-stack/Security_Netology/blob/main/3%20-%20Network%20protection/img/13-03-06.png?raw=true)
 
 *В качестве ответа пришлите события, которые попали в логи Suricata и Fail2Ban, прокомментируйте результат.*
